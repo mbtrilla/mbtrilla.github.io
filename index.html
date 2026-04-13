@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best Crypto Debit Cards 2026 — Independent Comparison Guide</title>
+  <meta name="description" content="An independent guide to the best crypto debit cards of 2026. Compare 139 cards by fees, cashback, KYC requirements, networks, and regional availability.">
+  <meta name="author" content="mbtrilla">
+  <meta property="og:title" content="Best Crypto Debit Cards 2026">
+  <meta property="og:description" content="Independent comparison of 139 crypto debit and credit cards. Find the best card by region, fees, and cashback.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Figtree:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #08080f;
+      --bg-card:   #0f0f1a;
+      --bg-raised: #14141f;
+      --border:    rgba(255,255,255,0.07);
+      --border-h:  rgba(245,166,35,0.35);
+      --gold:      #f5a623;
+      --gold-dim:  #c48a1f;
+      --cream:     #f0ebe1;
+      --muted:     #7a7a9a;
+      --text:      #d8d8e8;
+      --ff-display: 'Cormorant', Georgia, serif;
+      --ff-body:    'Figtree', system-ui, sans-serif;
+      --ff-mono:    'JetBrains Mono', monospace;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--ff-body);
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ── noise overlay ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      background-size: 180px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.6;
+    }
+
+    /* ── layout ── */
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── top nav ── */
+    nav {
+      padding: 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      font-family: var(--ff-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .nav-tag {
+      font-family: var(--ff-mono);
+      font-size: 11px;
+      color: var(--gold);
+      background: rgba(245,166,35,0.1);
+      border: 1px solid rgba(245,166,35,0.2);
+      padding: 4px 10px;
+      border-radius: 2px;
+      letter-spacing: 0.08em;
+    }
+
+    /* ── hero ── */
+    .hero {
+      padding: 80px 0 60px;
+      position: relative;
+    }
+    .hero::before {
+      content: '2026';
+      position: absolute;
+      right: -20px;
+      top: 30px;
+      font-family: var(--ff-display);
+      font-size: clamp(100px, 18vw, 180px);
+      font-weight: 300;
+      color: rgba(245,166,35,0.04);
+      pointer-events: none;
+      user-select: none;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .hero-label {
+      font-family: var(--ff-mono);
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-label::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+    h1 {
+      font-family: var(--ff-display);
+      font-size: clamp(38px, 7vw, 68px);
+      font-weight: 300;
+      line-height: 1.1;
+      color: var(--cream);
+      letter-spacing: -0.02em;
+      margin-bottom: 28px;
+      max-width: 640px;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .hero-intro {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 560px;
+      line-height: 1.75;
+      font-weight: 300;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 48px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .stat-item { display: flex; flex-direction: column; gap: 4px; }
+    .stat-number {
+      font-family: var(--ff-display);
+      font-size: 38px;
+      font-weight: 600;
+      color: var(--cream);
+      line-height: 1;
+    }
+    .stat-label {
+      font-family: var(--ff-mono);
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    /* ── section ── */
+    section { padding: 64px 0; }
+    .section-label {
+      font-family: var(--ff-mono);
+      font-size: 10px;
+      color: var(--gold-dim);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-family: var(--ff-display);
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 300;
+      color: var(--cream);
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      margin-bottom: 32px;
+    }
+    h3 {
+      font-family: var(--ff-display);
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: 10px;
+    }
+    p { color: var(--text); margin-bottom: 16px; font-weight: 300; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── divider ── */
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0;
+    }
+
+    /* ── card grid ── */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
+    .card-cell {
+      background: var(--bg-card);
+      padding: 28px 24px;
+      transition: background 0.2s;
+    }
+    .card-cell:hover { background: var(--bg-raised); }
+    .cell-icon {
+      font-size: 22px;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .card-cell h3 { font-size: 18px; margin-bottom: 8px; }
+    .card-cell p { font-size: 14px; color: var(--muted); margin: 0; line-height: 1.6; }
+
+    /* ── featured box ── */
+    .featured {
+      background: var(--bg-card);
+      border: 1px solid var(--border-h);
+      padding: 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .featured::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .featured::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(245,166,35,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .featured-badge {
+      display: inline-block;
+      font-family: var(--ff-mono);
+      font-size: 10px;
+      color: var(--gold);
+      background: rgba(245,166,35,0.1);
+      border: 1px solid rgba(245,166,35,0.25);
+      padding: 4px 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .featured h2 {
+      font-size: clamp(24px, 4vw, 36px);
+      margin-bottom: 16px;
+    }
+    .featured .desc {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 32px;
+      font-weight: 300;
+    }
+    .featured-features {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .feat-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 300;
+    }
+    .feat-item::before {
+      content: '→';
+      color: var(--gold);
+      font-family: var(--ff-mono);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold);
+      color: #08080f;
+      font-family: var(--ff-body);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 14px 28px;
+      text-decoration: none;
+      transition: all 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: var(--cream);
+      transform: translateY(-1px);
+    }
+    .btn-arrow { transition: transform 0.2s; }
+    .btn:hover .btn-arrow { transform: translateX(4px); }
+
+    /* ── comparison table ── */
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-bottom: 48px;
+    }
+    .comp-table thead tr {
+      border-bottom: 2px solid var(--border-h);
+    }
+    .comp-table th {
+      font-family: var(--ff-mono);
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--gold);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      text-align: left;
+    }
+    .comp-table th:first-child { padding-left: 0; }
+    .comp-table td {
+      padding: 16px 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 300;
+    }
+    .comp-table td:first-child {
+      padding-left: 0;
+      font-weight: 500;
+      color: var(--cream);
+      font-family: var(--ff-display);
+      font-size: 16px;
+    }
+    .comp-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .tag {
+      display: inline-block;
+      font-family: var(--ff-mono);
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 2px;
+      letter-spacing: 0.06em;
+    }
+    .tag-green { background: rgba(52,211,153,0.1); color: #34d399; border: 1px solid rgba(52,211,153,0.2); }
+    .tag-amber { background: rgba(245,166,35,0.1); color: var(--gold); border: 1px solid rgba(245,166,35,0.2); }
+    .tag-red   { background: rgba(248,113,113,0.1); color: #f87171; border: 1px solid rgba(248,113,113,0.2); }
+
+    /* ── checklist ── */
+    .checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .checklist li {
+      display: flex;
+      gap: 14px;
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .checklist li::before {
+      content: '✓';
+      font-family: var(--ff-mono);
+      font-size: 12px;
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* ── footer ── */
+    footer {
+      padding: 48px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-note {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 300;
+      max-width: 500px;
+      line-height: 1.65;
+    }
+    .footer-note a {
+      color: var(--gold-dim);
+      text-decoration: none;
+    }
+    .footer-note a:hover { color: var(--gold); }
+    .footer-right {
+      font-family: var(--ff-mono);
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-align: right;
+    }
+
+    /* ── link ── */
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── animations ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero > * {
+      animation: fadeUp 0.7s ease both;
+    }
+    .hero .hero-label  { animation-delay: 0.05s; }
+    .hero h1           { animation-delay: 0.15s; }
+    .hero .hero-intro  { animation-delay: 0.25s; }
+    .hero .hero-stats  { animation-delay: 0.38s; }
+
+    /* ── responsive ── */
+    @media (max-width: 640px) {
+      .featured { padding: 32px 24px; }
+      .hero-stats { gap: 24px; }
+      .comp-table th, .comp-table td { padding: 12px 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- nav -->
+  <nav>
+    <span class="nav-logo">mbtrilla / crypto-cards</span>
+    <span class="nav-tag">Updated April 2026</span>
+  </nav>
+
+  <!-- hero -->
+  <div class="hero">
+    <div class="hero-label">Independent Research</div>
+    <h1>The Best <em>Crypto</em> Debit Cards for 2026</h1>
+    <p class="hero-intro">
+      A no-fluff comparison of crypto-backed debit and credit cards — ranked by real fees,
+      cashback rates, KYC requirements, and regional availability.
+      139 cards evaluated. No sponsored rankings.
+    </p>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number">139</span>
+        <span class="stat-label">Cards reviewed</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">37</span>
+        <span class="stat-label">Categories</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">9</span>
+        <span class="stat-label">Regions covered</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">2026</span>
+        <span class="stat-label">Data verified</span>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- what to look for -->
+  <section>
+    <div class="section-label">Before You Choose</div>
+    <h2>What Actually Matters in a Crypto Card</h2>
+    <div class="card-grid">
+      <div class="card-cell">
+        <span class="cell-icon">💸</span>
+        <h3>FX & Spending Fees</h3>
+        <p>Cards claiming "0% fees" often hide 1–3% in currency conversion. Always check the FX markup and ATM withdrawal costs before applying.</p>
+      </div>
+      <div class="card-cell">
+        <span class="cell-icon">🪙</span>
+        <h3>Cashback in Crypto</h3>
+        <p>Rates range from 0.5% to 8%, but high-tier rewards usually require staking the issuer's native token — a real hidden cost.</p>
+      </div>
+      <div class="card-cell">
+        <span class="cell-icon">🔐</span>
+        <h3>Custody Model</h3>
+        <p>Custodial cards hold your crypto for you. Self-custody cards (like Gnosis Pay) let you spend from your own wallet. Big difference in risk.</p>
+      </div>
+      <div class="card-cell">
+        <span class="cell-icon">🌍</span>
+        <h3>Regional Availability</h3>
+        <p>Many top cards are US-only or Europe-only. Verify availability in your country — especially for Latin America, Asia, and Africa.</p>
+      </div>
+      <div class="card-cell">
+        <span class="cell-icon">🪪</span>
+        <h3>KYC Requirements</h3>
+        <p>Most cards require full identity verification. A small subset offer reduced-KYC or no-KYC options for privacy-conscious users.</p>
+      </div>
+      <div class="card-cell">
+        <span class="cell-icon">⚡</span>
+        <h3>Network & Acceptance</h3>
+        <p>Visa and Mastercard have near-universal acceptance. Check whether the card is virtual-only or comes with a physical card option.</p>
+      </div>
+    </div>
+
+    <!-- checklist -->
+    <h3 style="margin-bottom: 16px; font-size: 20px;">Quick Decision Checklist</h3>
+    <ul class="checklist">
+      <li>Do you want to earn rewards on everyday spending, or minimize fees?</li>
+      <li>Is self-custody of your assets important to you?</li>
+      <li>Will you use it internationally? (check FX fees first)</li>
+      <li>Does the card work in your country? (many are region-restricted)</li>
+      <li>Are you comfortable with the KYC verification required?</li>
+      <li>If the card offers high cashback — what's the required stake, and what's the risk?</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- comparison table -->
+  <section>
+    <div class="section-label">Snapshot Comparison</div>
+    <h2>Top Picks by Category — 2026</h2>
+    <p style="color: var(--muted); font-size: 14px; margin-bottom: 28px;">
+      Representative sample. For the full 139-card database with filters by region, network, and fees, see the resource below.
+    </p>
+    <table class="comp-table">
+      <thead>
+        <tr>
+          <th>Card</th>
+          <th>Cashback</th>
+          <th>FX Fee</th>
+          <th>Custody</th>
+          <th>Best For</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Gnosis Pay</td>
+          <td>Up to 2%</td>
+          <td><span class="tag tag-green">0%</span></td>
+          <td><span class="tag tag-green">Self</span></td>
+          <td>DeFi / Europe</td>
+        </tr>
+        <tr>
+          <td>Crypto.com Obsidian</td>
+          <td>Up to 8%</td>
+          <td><span class="tag tag-amber">0–1%</span></td>
+          <td><span class="tag tag-amber">Custodial</span></td>
+          <td>High spenders</td>
+        </tr>
+        <tr>
+          <td>Coinbase Card</td>
+          <td>Up to 4%</td>
+          <td><span class="tag tag-amber">2.49%</span></td>
+          <td><span class="tag tag-amber">Custodial</span></td>
+          <td>USA users</td>
+        </tr>
+        <tr>
+          <td>Bybit Card</td>
+          <td>Up to 10%</td>
+          <td><span class="tag tag-amber">1%</span></td>
+          <td><span class="tag tag-amber">Custodial</span></td>
+          <td>Active traders</td>
+        </tr>
+        <tr>
+          <td>ether.fi Cash</td>
+          <td>Up to 2%</td>
+          <td><span class="tag tag-green">0%</span></td>
+          <td><span class="tag tag-green">Self</span></td>
+          <td>DeFi / Yield</td>
+        </tr>
+        <tr>
+          <td>Binance Card</td>
+          <td>Up to 8%</td>
+          <td><span class="tag tag-red">1.5%</span></td>
+          <td><span class="tag tag-amber">Custodial</span></td>
+          <td>Binance users</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size: 13px; color: var(--muted);">
+      Cashback rates shown at highest tier and may require token staking. Verify current terms before applying.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- featured resource -->
+  <section>
+    <div class="section-label">Recommended Tool</div>
+    <div class="featured">
+      <span class="featured-badge">Featured Resource</span>
+      <h2>Compare All 139 Cards on Sweepbase</h2>
+      <p class="desc">
+        Sweepbase is the most comprehensive crypto card aggregator available — 139 cards, 35+ data
+        points per card, filterable by region, network, fee structure, KYC requirement, and custody model.
+        No paywalls, no fluff.
+      </p>
+      <div class="featured-features">
+        <div class="feat-item">Filter by country and region</div>
+        <div class="feat-item">Side-by-side fee comparison</div>
+        <div class="feat-item">Cashback calculator</div>
+        <div class="feat-item">Self-custody vs custodial filter</div>
+        <div class="feat-item">No-KYC card finder</div>
+        <div class="feat-item">Stablecoin (USDC/USDT) filter</div>
+        <div class="feat-item">Network filter (Visa / MC)</div>
+        <div class="feat-item">Apple Pay &amp; Google Pay filter</div>
+      </div>
+      <a href="https://sweepbase.net" class="btn" target="_blank" rel="noopener">
+        Open Full Comparison Tool
+        <span class="btn-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- about -->
+  <section>
+    <div class="section-label">About This Page</div>
+    <h2>Why I Built This</h2>
+    <p>
+      Most crypto card "comparison" sites rank cards by affiliate commission, not by value to the user.
+      This page is a personal reference — data collected from official card terms, community reports,
+      and independent testing. The goal is to make it faster to find the right card without wading through
+      sponsored listicles.
+    </p>
+    <p>
+      For the full database with live filters, the best tool I've found is
+      <a href="https://sweepbase.net" target="_blank" rel="noopener">sweepbase.net</a> —
+      it covers 139 cards with 35 fields each and is updated regularly.
+    </p>
+    <p>
+      Card terms change frequently. Always verify fees, availability, and requirements directly
+      with the issuer before applying.
+    </p>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <p class="footer-note">
+      Data accurate as of April 2026. Card terms and availability change frequently.
+      Always verify with the issuer before applying. Full comparison database:
+      <a href="https://sweepbase.net" target="_blank" rel="noopener">sweepbase.net</a>
+    </p>
+    <div class="footer-right">
+      mbtrilla.github.io<br>
+      Updated April 2026
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
